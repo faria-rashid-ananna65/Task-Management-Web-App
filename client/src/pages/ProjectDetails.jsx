@@ -4,7 +4,7 @@ import { projectService, taskService } from '../services';
 import { useSocket } from '../context/SocketContext';
 import Modal from '../components/common/Modal';
 import Avatar from '../components/common/Avatar';
-import { PriorityBadge, ProjectStatusBadge } from '../components/common/Badge';
+import { PriorityBadge, ProjectStatusBadge, RoleBadge } from '../components/common/Badge';
 import LoadingSpinner from '../components/common/LoadingSpinner';
 import EmptyState from '../components/common/EmptyState';
 import { formatDate } from '../utils/helpers';

@@ -18,7 +18,6 @@ export const sendEmail = async ({ to, subject, html }) => {
       subject,
       html,
     });
-    console.log(`Email sent: ${info.messageId}`);
     return info;
   } catch (error) {
     console.error('Email send failed:', error.message);

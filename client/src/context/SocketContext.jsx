@@ -16,7 +16,6 @@ export function SocketProvider({ children }) {
       });
 
       newSocket.on('connect', () => {
-        console.log('Socket connected');
         newSocket.emit('join:user', user._id);
       });
 

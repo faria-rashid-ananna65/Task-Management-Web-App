@@ -42,7 +42,7 @@ export const getOwnerDashboard = async (req, res, next) => {
       { $group: { _id: '$status', count: { $sum: 1 } } },
     ]);
 
-    const projectsByStatus = await Task.aggregate([
+    const projectsByStatus = await Project.aggregate([
       { $group: { _id: '$status', count: { $sum: 1 } } },
     ]);
 

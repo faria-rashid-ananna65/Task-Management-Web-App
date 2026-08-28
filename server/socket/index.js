@@ -23,7 +23,6 @@ export const initializeSocket = (io) => {
   });
 
   io.on('connection', async (socket) => {
-    console.log(`User connected: ${socket.userName}`);
 
     onlineUsers.set(socket.userId, socket.id);
 
@@ -56,7 +55,6 @@ export const initializeSocket = (io) => {
     });
 
     socket.on('disconnect', async () => {
-      console.log(`User disconnected: ${socket.userName}`);
       onlineUsers.delete(socket.userId);
 
       await User.findByIdAndUpdate(socket.userId, {
