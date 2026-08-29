@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     buildCommand: cd client && npm install && npm run build
-    startCommand: cd server && node index.js
+    startCommand: cd server && npm install && node index.js
     envVars:
       - key: NODE_ENV
         value: production
