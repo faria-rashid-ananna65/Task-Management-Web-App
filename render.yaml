@@ -26,13 +26,3 @@ services:
         sync: false
       - key: IMAGEKIT_URL_ENDPOINT
         sync: false
-      - key: SMTP_HOST
-        value: smtp.gmail.com
-      - key: SMTP_PORT
-        value: "587"
-      - key: SMTP_USER
-        sync: false
-      - key: SMTP_PASS
-        sync: false
-      - key: FROM_EMAIL
-        value: "TaskFlow <noreply@taskflow.com>"
