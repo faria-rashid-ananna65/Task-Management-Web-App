@@ -2,6 +2,14 @@
 
 A modern, real-time task management platform built with React, Node.js, MongoDB, and Socket.io.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-f97316?style=for-the-badge)]( https://taskflow-6amu.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)]( https://github.com/faria-rashid-ananna65/Task-Management-Web-App)
+[![Stack](https://img.shields.io/badge/Stack-MERN-339933?style=for-the-badge&logo=mongodb&logoColor=white)](#tech-stack)
+
+Website Screenshots
+![Homepage Screenshot](./screenshots/home.png)
+![Menu & Cart](./screenshots/menu.png)
+![Admin Dashboard](./screenshots/admin.png)
 ---
 
 ## Tech Stack
@@ -245,6 +253,14 @@ Client: `http://localhost:5173` (proxied to server)
 | DELETE | /api/owner/users/:id | Delete user |
 
 ---
+
+**Author**
+
+Faria (Faria WebDev)
+
+GitHub: (https://github.com/faria-rashid-ananna65)
+
+LinkedIn: (https://www.linkedin.com/in/faria-rashid-ananna-a06839335)
 
 ## Roadmap
 
