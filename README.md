@@ -254,13 +254,12 @@ Client: `http://localhost:5173` (proxied to server)
 
 ---
 
-**Author**
 
-Faria (Faria WebDev)
+### Author
 
-GitHub: (https://github.com/faria-rashid-ananna65)
-
-LinkedIn: (https://www.linkedin.com/in/faria-rashid-ananna-a06839335)
+**Faria (Faria WebDev)**
+**GitHub: (https://github.com/faria-rashid-ananna65)**
+**LinkedIn: (https://www.linkedin.com/in/faria-rashid-ananna-a06839335)**
 
 ## Roadmap
 
